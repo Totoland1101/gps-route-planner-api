@@ -1,6 +1,6 @@
 # GPS Route Planner API
 
-REST API that stores saved routes for the [GPS Route Planner web app](https://github.com/Totoland1101/GPS_FRONT_END). Each route has a name, a description and its points, kept as JSON in PostgreSQL.
+REST API that stores saved routes for the [GPS Route Planner web app](https://github.com/Totoland1101/GPS_FRONT_END). Each route has a name, a description and its points, kept as JSON in PostgreSQL. I built it as a take-home test.
 
 ## Built with
 
